@@ -1,0 +1,7 @@
+{
+  "name": "Land Area Calculator – India",
+  "description": "Accurate land area calculator for Indian land measurement units with easy conversions, state-specific standards, and multilingual support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
